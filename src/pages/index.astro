@@ -1,54 +1,69 @@
 ---
-import Layout from "../layouts/Layout.astro";
+import Anchor from "@/components/Anchor.astro";
+import LanguageSwitcher from "@/components/LanguageSwitcher.astro";
+import Layout from "@/layouts/Layout.astro";
+import Icon from "node_modules/astro-icon/components/Icon.astro";
+import * as m from "../paraglide/messages.js";
 ---
 
-<Layout title="João Miranda">
-  <main>
-    <img
-      width="384"
-      height="164"
-      class="mx-auto w-96 h-auto"
-      src="/hero.svg"
-      alt="Hero"
-    />
+<Layout title="dot">
+  <h1 class="text-xl">João "dot" Miranda</h1>
+  <h2 class="text-zinc-500 leading-none">
+    <span>Full Stack Developer</span>
+    <span
+      class="inline-block align-middle size-1 bg-orange-700 rounded-full animate-pulse"
+    ></span>
+    <span>{m.nationality}</span>
+  </h2>
 
-    <h1 class="mt-8 font-audiowide text-4xl">João Miranda</h1>
+  <div class="flex flex-col gap-y-6 mt-10">
+    <p class="leading-relaxed">
+      Hello, I'm a full-stack developer with nearly three years of experience
+      specializing in web solutions. My journey in the web development world has
+      led me to work on a diverse range of projects, from maintaining and
+      revamping company websites to developing backoffice applications and
+      tools.
+    </p>
 
-    <small
-      class="font-bold text-background dark:text-background bg-accent dark:bg-secondary px-2 rounded-md inline-block leading-snug"
-    >
-      Digital Craftsman (Developer)
-    </small>
+    <p class="leading-relaxed">
+      A highlight in my career has been integrating bank APIs to facilitate home
+      loan credit simulations. These integrations have provided users with
+      insights to make informed financial decisions without making a single
+      transaction.
+    </p>
 
-    <section id="about" class="mt-8">
-      <h2
-        class="font-audiowide text-3xl underline decoration-accent dark:decoration-accent-dark"
-      >
-        About
-      </h2>
+    <p class="leading-relaxed">
+      Always eager to explore, I'm driven by new tech innovations and am
+      constantly on the hunt for the next big thing in the digital world. I've
+      also recently started venturing into the DevOps realm, aiming to optimize
+      CI/CD flows and how applications are integrated into infrastructures.
+    </p>
+  </div>
 
-      <p class="mt-2 indent-3">
-        Hello, I'm a full-stack developer with nearly three years of experience
-        specializing in web solutions. My journey in the web development world
-        has led me to work on a diverse range of projects, from maintaining and
-        revamping company websites to developing backoffice applications and
-        tools.
-      </p>
+  <!-- <div class="mt-10 flex flex-col items-start gap-y-1.5">
+    <Anchor href="/projects">Projects</Anchor>
 
-      <p class="mt-2 indent-3">
-        A highlight in my career has been integrating bank APIs to facilitate
-        home loan credit simulations. These integrations have provided users
-        with insights to make informed financial decisions without making a
-        single transaction.
-      </p>
+    <Anchor href="/jobs">Jobs</Anchor>
+  </div> -->
 
-      <p class="mt-2 indent-3">
-        Always eager to explore, I'm driven by new tech innovations and am
-        constantly on the hunt for the next big thing in the digital world. I've
-        also recently started venturing into the DevOps realm, aiming to
-        optimize CI/CD flows and how applications are integrated in
-        infrastructures.
-      </p>
-    </section>
-  </main>
+  <hr class="w-full border-b-[1px] border-zinc-700 my-3" />
+
+  <div class="flex flex-col items-start gap-y-1.5">
+    <Anchor href="https://github.com/jptmiranda" newTab>
+      <span>Github</span>
+      <Icon class="text-xl" name="carbon:launch" />
+    </Anchor>
+
+    <Anchor href="https://www.linkedin.com/in/jptmiranda" newTab>
+      <span>LinkedIn</span>
+      <Icon class="text-xl" name="carbon:launch" />
+    </Anchor>
+
+    <Anchor href="mailto:joao.t.m@proton.me" newTab>
+      <span>Email</span>
+      <Icon class="text-xl" name="carbon:launch" />
+    </Anchor>
+  </div>
+
+  <LanguageSwitcher />
 </Layout>
